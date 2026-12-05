@@ -85,6 +85,9 @@ https://github.com/razancevandrej08-del/lab1-comprehensive-Razance/tree/develop
 
 ### 3.2. Контроль доступа и стандарты оформления
 
+<img width="865" height="501" alt="image" src="https://github.com/user-attachments/assets/e32257f1-8dd2-4c14-9d1b-71a170f691c3" />
+
+
 Для ветки `develop` включена защита. Наличие защиты не означает автоматически, что включены все возможные ограничения: обязательное одобрение ревью и обязательные проверки настраиваются отдельно.
 
 В репозиторий добавлены:
