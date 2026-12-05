@@ -138,6 +138,8 @@ flake8 src
 5. При отсутствии обнаруженных нарушений результат становится успешным.
 
 Примеры запусков:
+<img width="2119" height="1218" alt="image" src="https://github.com/user-attachments/assets/e9cc91c9-29d7-4f0c-88c1-4cf4fddd6304" />
+<img width="1000" height="596" alt="image" src="https://github.com/user-attachments/assets/09fae419-d034-4140-9a4e-426d387473a8" />
 
 - [Неуспешная проверка Quality Gate](https://github.com/razancevandrej08-del/lab1-comprehensive-Razance/actions/runs/47447452141).
 - [Успешная проверка после исправлений](https://github.com/razancevandrej08-del/lab1-comprehensive-Razance/actions/runs/47451253679).
@@ -149,6 +151,7 @@ flake8 src
 ## 5. Обратное проектирование и планирование ревью
 
 ### 5.1. Анализ алгоритма
+<img width="1800" height="3400" alt="image" src="https://github.com/user-attachments/assets/421d0e87-151b-4c67-9807-77e6f0071353" />
 
 Объект анализа:
 
